@@ -1,0 +1,7 @@
+canonical_sku,vendor_item_num,epic_item_id,description,uom_each_factor,category
+SKU-1001,V-778,E5501,Central Line Catheter Kit,1,Catheters
+SKU-1002,V-231,E5502,10ml Luer Syringe,100,Syringes
+SKU-1003,V-905,E5503,Nitrile Glove (Medium),200,PPE
+SKU-1004,V-410,E5504,IV Infusion Set,1,IV Therapy
+SKU-1005,V-512,E5505,N95 Respirator,20,PPE
+SKU-1006,V-640,,Suction Tubing,1,Airway
