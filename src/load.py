@@ -18,6 +18,7 @@ def main() -> None:
     target_file = sys.argv[1] if len(sys.argv) > 1 else str(default_file)
 
     df = load_dataframe(target_file)
+    print(f"Loaded {len(df)} rows from {target_file}")
     print(df)
 
 
