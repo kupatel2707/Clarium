@@ -12,6 +12,7 @@ def load_dataframe(file_path: str) -> pd.DataFrame:
         raise FileNotFoundError(f"File not found: {file_path}")
     return pd.read_csv(path)
 
+print("hello world")
 
 def main() -> None:
     default_file = Path(__file__).resolve().parent.parent / "data" / "item_master.csv"
